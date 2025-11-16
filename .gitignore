@@ -1,0 +1,21 @@
+# R specific
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+
+# Output folders
+RF_by_niche/
+
+# Plots (optional, if you don't want to track large image files)
+*.png
+*.pdf
+*.jpeg
+*.jpg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# RStudio projects
+*.Rproj
